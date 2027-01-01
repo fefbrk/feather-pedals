@@ -5,7 +5,7 @@
 <p align="center"><strong>Pedala istediğin kadar bas.</strong><br>
 Klavye ve fareyle kademeli gaz, fren ve debriyaj; fareyle ya da A/D ile direksiyon.</p>
 
-<p align="center"><img src="images/feather-loop-tr.gif" width="680" alt="Tuşlara basınca uygulamadaki tüy doluyor: gaz %35, %75 ve %100, fren %50, sonra debriyaj %75 ve %100"></p>
+<p align="center"><img src="images/feather-loop-tr.gif" width="680" alt="Tuşlara basınca uygulamadaki tüy doluyor: W tek başına gaz %75; Z basılıyken tüy boş durur, W de basılınca gaz %35; Shift + W gaz %100; Ctrl + S fren %50; sonra debriyaj %75 ve %100"></p>
 
 <p align="center"><a href="https://github.com/fefbrk/feather-pedals/releases/latest"><img src="images/download-tr.svg" alt="Feather Pedals'ı Windows 10/11 (64 bit) için ücretsiz indir"></a></p>
 

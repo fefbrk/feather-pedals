@@ -5,7 +5,7 @@
 <p align="center"><strong>Press the pedals as much as you want.</strong><br>
 Gradual throttle, brake and clutch from your keyboard and mouse, plus steering with the mouse or A/D.</p>
 
-<p align="center"><img src="images/feather-loop-en.gif" width="680" alt="The feather in the app fills as keys are pressed: throttle at 35%, 75% and 100%, brake at 50%, then clutch at 75% and 100%"></p>
+<p align="center"><img src="images/feather-loop-en.gif" width="680" alt="The feather in the app fills as keys are pressed: W alone gives 75% throttle; holding Z leaves the feather empty until W is pressed too, giving 35% throttle; Shift + W gives 100% throttle; Ctrl + S gives 50% brake; then the clutch at 75% and 100%"></p>
 
 <p align="center"><a href="https://github.com/fefbrk/feather-pedals/releases/latest"><img src="images/download-en.svg" alt="Download Feather Pedals for Windows 10/11 (64-bit), free"></a></p>
 
