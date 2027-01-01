@@ -9,6 +9,7 @@ Klavye ve fareyle kademeli gaz, fren ve debriyaj; fareyle ya da A/D ile direksiy
 
 <p align="center"><a href="https://github.com/fefbrk/feather-pedals/releases/latest"><img src="images/download-tr.svg" alt="Feather Pedals'ı Windows 10/11 (64 bit) için ücretsiz indir"></a></p>
 
+https://github.com/user-attachments/assets/f543bc5e-6f6b-4f80-9aed-a440af8811c8
 
 ## Tüy ne gösteriyor?
 

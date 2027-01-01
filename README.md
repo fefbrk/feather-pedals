@@ -9,6 +9,7 @@ Gradual throttle, brake and clutch from your keyboard and mouse, plus steering w
 
 <p align="center"><a href="https://github.com/fefbrk/feather-pedals/releases/latest"><img src="images/download-en.svg" alt="Download Feather Pedals for Windows 10/11 (64-bit), free"></a></p>
 
+https://github.com/user-attachments/assets/56cefb76-9dad-4bb1-b3c6-6b687230b137
 
 ## What does the feather show?
 
